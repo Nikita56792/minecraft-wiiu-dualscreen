@@ -78,3 +78,9 @@ python3 tools/build.py
 - **1080p CAS fallback**: 1080p CAS activates only when the console/emulator TV scan mode is `GX2_TV_SCAN_MODE_1080P` and both the 1080p Foreground Bucket scan buffer and 22 MB MEM1 reserved block fit all required TV + DRC surfaces; otherwise the renderer transparently falls back to 720p.
 - **Reverb in split-audio mode**: When TV and GamePad audio outputs are split (`separateOutputs == true`), the shared Miles reverb bus is muted (`fWet = ZERO`) to prevent cross-player audio bleed between TV speakers and the GamePad.
 - **No copyrighted assets or keys**: Users must provide their own Update v688 dump to run `tools/prepare.py` and `tools/package.py`.
+
+## License
+
+Released under the **GNU General Public License v3.0** — see [LICENSE](LICENSE).
+
+This software is provided **"AS IS"**, without warranty of any kind, express or implied. The entire risk as to the quality, performance, and use of the software is with you (see Sections 15–16 of [LICENSE](LICENSE)).
