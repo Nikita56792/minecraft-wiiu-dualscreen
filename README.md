@@ -79,6 +79,16 @@ python3 tools/build.py
 - **Reverb in split-audio mode**: When TV and GamePad audio outputs are split (`separateOutputs == true`), the shared Miles reverb bus is muted (`fWet = ZERO`) to prevent cross-player audio bleed between TV speakers and the GamePad.
 - **No copyrighted assets or keys**: Users must provide their own Update v688 dump to run `tools/prepare.py` and `tools/package.py`.
 
+## Parhelio Links & Support
+
+- **Website:** [parhelio.ru](https://parhelio.ru) (RU/CIS) · [global.parhelio.ru](https://global.parhelio.ru) (Global)
+- **Documentation:** [Minecraft: Wii U Edition DualScreen (RU)](https://parhelio.ru/docs/games/minecraft/) · [EN](https://parhelio.ru/docs/en/games/minecraft/)
+- **Parhelio Launcher:** [parhelio.ru/#launcher](https://parhelio.ru/#launcher)
+- **Support / Donate:** [Boosty](https://boosty.to/parhelios/donate) · [ЮMoney](https://yoomoney.ru/to/4100119696403242)
+- **Contact:** [help@parhelio.ru](mailto:help@parhelio.ru)
+
+Independent project, not affiliated with Nintendo or original rights holders.
+
 ## License
 
 Released under the **GNU General Public License v3.0** — see [LICENSE](LICENSE).
